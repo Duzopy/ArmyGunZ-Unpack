@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML>
+<MAP id="0" MapName ="Mansion" MapImageName= "Mansion.bmp" BannerName = "banner_Mansion.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="1" MapName ="Prison" MapImageName= "Prison.bmp" BannerName = "banner_Prison.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="2" MapName ="Station" MapImageName= "Station.bmp" BannerName = "banner_Station.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="3" MapName ="Prison II" MapImageName= "PrisonII.bmp" BannerName = "banner_Prison II.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="4" MapName ="Battle Arena" MapImageName= "Arena.bmp" BannerName = "banner_Battle Arena.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="5" MapName ="Town" MapImageName= "Town.bmp" BannerName = "banner_Town.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="6" MapName ="Dungeon" MapImageName= "Dungeon.bmp" BannerName = "banner_Dungeon.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="7" MapName ="Ruin" MapImageName= "Ruin.bmp" BannerName = "banner_Ruin.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="8" MapName ="Island" MapImageName= "Island.bmp" BannerName = "banner_island.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="9" MapName ="Garden" MapImageName= "Garden.bmp" BannerName = "banner_Garden.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="10" MapName ="Castle" MapImageName= "Castle.bmp" BannerName = "banner_Castle.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "true" bIsCTFMap="true"></MAP>
+<MAP id="11" MapName ="Factory" MapImageName= "Factory.bmp" BannerName = "banner_Factory.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="12" MapName ="Port" MapImageName= "Port.bmp" BannerName = "banner_port.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="13" MapName ="Lost Shrine" MapImageName= "LostShrine.bmp" BannerName = "banner_Lost Shrine.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="14" MapName ="Stairway" MapImageName= "Stairway.bmp" BannerName = "banner_Stairway.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "true" bIsCTFMap="true"></MAP>
+<MAP id="15" MapName ="Snow_Town" MapImageName= "SnowTown.bmp" BannerName = "banner_Snow_Town.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="16" MapName ="Hall" MapImageName= "Hall.bmp" BannerName = "banner_Hall.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "true"></MAP>
+<MAP id="17" MapName ="Catacomb" MapImageName= "Catacomb.bmp" BannerName = "banner_Catacomb.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "true"></MAP>
+<MAP id="18" MapName ="Jail" MapImageName= "Jail.bmp" BannerName = "banner_Jail.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "true"></MAP>
+<MAP id="19" MapName ="Shower Room" MapImageName= "ShowerRoom.bmp" BannerName = "banner_Shower Room.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "true"></MAP>
+<MAP id="20" MapName ="High_Haven" MapImageName= "HighHaven.bmp" BannerName = "banner_High_Haven.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="21" MapName ="Citadel" MapImageName= "Citadel.bmp" BannerName = "banner_Citadel.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="22" MapName ="RelayMap" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="23" MapName ="WeaponShop" MapImageName= "WeaponShop.bmp" BannerName = "banner_WeaponShop.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="24" MapName ="Pavilion" MapImageName= "Pavilion.bmp" BannerName = "banner_Pavilion.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="true"></MAP>
+<MAP id="25" MapName ="Skillmap" MapImageName= "Skillmap.bmp" BannerName = "banner_Skillmap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap = "false"></MAP>
+<MAP id="26" MapName ="SkillmapV2" MapImageName= "SkillmapV2.bmp" BannerName = "banner_SkillmapV2.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap = "false"></MAP>
+<MAP id="27" MapName ="SkillmapV3" MapImageName= "SkillmapV3.bmp" BannerName = "banner_SkillmapV3.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap = "false"></MAP>
+<MAP id="28" MapName ="SkillmapV4" MapImageName= "SkillmapV4.bmp" BannerName = "banner_SkillmapV4.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap = "false"></MAP>
+<MAP id="29" MapName ="SkillmapV5" MapImageName= "SkillmapV5.bmp" BannerName = "banner_SkillmapV5.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap = "false"></MAP>
+<MAP id="30" MapName ="SkillmapV6" MapImageName= "SkillmapV6.bmp" BannerName = "banner_SkillmapV6.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap = "false"></MAP>
+<MAP id="31" MapName ="SkillmapV7" MapImageName= "SkillmapV7.bmp" BannerName = "banner_SkillmapV7.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap = "false"></MAP>
+<MAP id="32" MapName ="SkillmapV8" MapImageName= "SkillmapV8.bmp" BannerName = "banner_SkillmapV8.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap = "false"></MAP>
+<MAP id="33" MapName ="1vs1" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "true" bIsCTFMap="false"></MAP>
+<MAP id="34" MapName ="360-Sniper-Duel" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="35" MapName ="4Training_Room" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="36" MapName ="AirDuel" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="37" MapName ="AlienTeam" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="38" MapName ="Allien-Ship" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="39" MapName ="AngryBirds_WH" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="40" MapName ="Atack-Defense" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="41" MapName ="Basketball" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="42" MapName ="BlitzKrieg" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="43" MapName ="Block_Space" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="44" MapName ="cs_assault_new" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="45" MapName ="Cs_deathmatchz" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="46" MapName ="CTFzor" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="47" MapName ="CyberSports" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="48" MapName ="DabawCity" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="49" MapName ="DBZ" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "true" bIsCTFMap="false"></MAP>
+<MAP id="50" MapName ="Delta" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="51" MapName ="de_dust" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="52" MapName ="De_dust2" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="53" MapName ="Dojo" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="54" MapName ="EldinBridge" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="55" MapName ="eRing" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="56" MapName ="Eventroom" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="57" MapName ="Event_Nade" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="58" MapName ="Event_Survivor" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="59" MapName ="Evilspace" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="60" MapName ="FootBall" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="61" MapName ="Fortress" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="62" MapName ="Gunz-Mart" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="63" MapName ="Halloween Town" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="64" MapName ="House_Simpsons2" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="65" MapName ="HyperBigMap" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="66" MapName ="Lipit" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="68" MapName ="Magallanes" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="69" MapName ="Master_Skiller" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="70" MapName ="Mine" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="71" MapName ="M_House" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="72" MapName ="Nagrand-Underground" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="73" MapName ="NightStreet" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="74" MapName ="Plaza" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="75" MapName ="Raitem" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="76" MapName ="Residential" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="77" MapName ="ShootTheDuck" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="78" MapName ="ShowerRoom" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="79" MapName ="SniperDrop" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="80" MapName ="Snow_Town2" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="81" MapName ="Street_Duel" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="82" MapName ="Structure" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="83" MapName ="SunGarden" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="84" MapName ="Sunrise" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="85" MapName ="Superflip" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="86" MapName ="SuperMario3" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="87" MapName ="TheSweetSkill" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="88" MapName ="TheTunnel" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="89" MapName ="Triboss" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="90" MapName ="Trickly_Skills" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="91" MapName ="Trickus" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="92" MapName ="Tunnel" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="93" MapName ="Vice" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="94" MapName ="WallclimbV0" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="96" MapName ="WeaponShop_ACT" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="97" MapName ="Wonderland" MapImageName= "RelayMap" BannerName = "banner_RelayMap.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="98" MapName ="HighSkillV1" MapImageName= "HighSkillV1.bmp" BannerName = "banner_HighSkillV1.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="99" MapName ="HighSkillV2" MapImageName= "HighSkillV2.bmp" BannerName = "banner_HighSkillV2.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="100" MapName ="HighSkillV3" MapImageName= "HighSkillV3.bmp" BannerName = "banner_HighSkillV3.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="101" MapName ="KerbecsSkillTrailV1" MapImageName= "KerbecsSkillTrailV1.bmp" BannerName = "banner_KerbecsSkillTrailV1.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="102" MapName ="KingOfMapsV1" MapImageName= "KingOfMapsV1.bmp" BannerName = "banner_KingOfMapsV1.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="103" MapName ="KingOfMapsV2" MapImageName= "KingOfMapsV2.bmp" BannerName = "banner_KingOfMapsV1.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="104" MapName ="LegendSkillV1" MapImageName= "LegendSkillV1.bmp" BannerName = "banner_LegendSkillV1.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="105" MapName ="LightSkillTrailV4" MapImageName= "LightSkillTrailV4.bmp" BannerName = "banner_LightSkillTrailV4.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="106" MapName ="LightSkillTrailV5" MapImageName= "LightSkillTrailV5.bmp" BannerName = "banner_LightSkillTrailV5.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="107" MapName ="AgilitySkillTrailV1" MapImageName= "AgilitySkillTrailV1.bmp" BannerName = "banner_AgilitySkillTrailV1.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="108" MapName ="AgilitySkillTrailV2" MapImageName= "AgilitySkillTrailV2.bmp" BannerName = "banner_AgilitySkillTrailV2.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="109" MapName ="AgilitySkillTrailV3" MapImageName= "AgilitySkillTrailV3.bmp" BannerName = "banner_AgilitySkillTrailV3.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="110" MapName ="AgilitySkillTrailV4" MapImageName= "AgilitySkillTrailV4.bmp" BannerName = "banner_AgilitySkillTrailV4.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="111" MapName ="AgilitySkillTrailV5" MapImageName= "AgilitySkillTrailV5.bmp" BannerName = "banner_AgilitySkillTrailV5.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="112" MapName ="AlphaSkillTrail_V1" MapImageName= "AlphaSkillTrail_V1.bmp" BannerName = "banner_AlphaSkillTrail_V1.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="113" MapName ="B_Wall" MapImageName= "B_Wall.bmp" BannerName = "banner_B_Wall.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+<MAP id="114" MapName ="Snow Dust_Dew" MapImageName= "Snow Dust_Dew.bmp" BannerName = "banner_Snow Dust_Dew.tga" ExpRatio ="1" MaxPlayers ="126" bOnlyDuelMap = "false" bIsCTFMap="false"></MAP>
+</XML>

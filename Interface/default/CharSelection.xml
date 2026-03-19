@@ -1,0 +1,584 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML ID="SelChar">
+	<Schema xmlns="MaietData" xmlns:dt="MaietDataTypes" />
+	<FRAME item="CharSelection">
+		<FRAMELOOK>NullFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>800</W>
+			<H>600</H>
+		</BOUNDS>
+		<TITLEBAR>false</TITLEBAR>
+		<RESIZABLE>false</RESIZABLE>
+		<FOCUSABLE>false</FOCUSABLE>
+		<VISIBLE>false</VISIBLE>
+	</FRAME>
+
+	<PICTURE item="CharSel_BGImgTop" parent="CharSelection">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>802</W>
+			<H>60</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>blacknullframe.tga</BITMAP>
+	</PICTURE>
+	
+	<PICTURE item="CharSel_BGImgBottom" parent="CharSelection">
+		<BOUNDS>
+			<X>0</X>
+			<Y>540</Y>
+			<W>802</W>
+			<H>60</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>blacknullframe.tga</BITMAP>
+	</PICTURE>
+
+	<FRAME item="CharSel_AnnouncementFrame">
+		<FRAMELOOK>DefaultFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>50</X>
+			<Y>50</Y>
+			<W>300</W>
+			<H>400</H>
+		</BOUNDS>
+		<RESIZABLE>false</RESIZABLE>
+		<MOVABLE>false</MOVABLE>
+		<TEXT></TEXT>
+		<VISIBLE>FALSE</VISIBLE>
+	</FRAME>
+
+	<PICTURE item="CharSel_AnnouncementImage" parent="CharSel_AnnouncementFrame">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>300</W>
+			<H>400</H>
+		</BOUNDS>
+		<STRETCH/>
+		<STRETCH/>
+		<BITMAP>bluenullframe.tga</BITMAP>
+	</PICTURE>
+
+	<BMBUTTON item="CharSel_AnnouncementButtonBackTo" parent="CharSel_AnnouncementFrame">
+	<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>108</X>
+			<Y>370</Y>
+			<W>91</W>
+			<H>27</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">char_delete_off_kr.tga</BITMAP>
+		<BITMAP type="over">char_delete_on_kr.tga</BITMAP>
+		<BITMAP type="down">char_delete_on_kr.tga</BITMAP>
+	</BMBUTTON>
+
+	<BMBUTTON item="CharSel_AnnouncementForwardButton" parent="CharSel_AnnouncementFrame">
+	<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>172</X>
+			<Y>370</Y>
+			<W>91</W>
+			<H>27</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">char_delete_off_kr.tga</BITMAP>
+		<BITMAP type="over">char_delete_on_kr.tga</BITMAP>
+		<BITMAP type="down">char_delete_on_kr.tga</BITMAP>
+	</BMBUTTON>
+
+	<PICTURE item="CharSel_Selectbar0" parent="CharSelection">
+		<BOUNDS>
+			<X>560</X>
+			<Y>320</Y>
+			<W>238</W>
+			<H>39</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>selectbar.tga</BITMAP>
+		<VISIBLE>true</VISIBLE>
+	</PICTURE>
+	
+	<PICTURE item="CharSel_Selectbar1" parent="CharSelection">
+		<BOUNDS>
+			<X>560</X>
+			<Y>370</Y>
+			<W>238</W>
+			<H>39</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>selectbar.tga</BITMAP>
+		<VISIBLE>true</VISIBLE>
+	</PICTURE>
+
+	<PICTURE item="CharSel_Selectbar2" parent="CharSelection">
+		<BOUNDS>
+			<X>560</X>
+			<Y>420</Y>
+			<W>238</W>
+			<H>39</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>selectbar.tga</BITMAP>
+		<VISIBLE>true</VISIBLE>
+	</PICTURE>
+
+	<PICTURE item="CharSel_Selectbar3" parent="CharSelection">
+		<BOUNDS>
+			<X>560</X>
+			<Y>470</Y>
+			<W>238</W>
+			<H>39</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>selectbar.tga</BITMAP>
+		<VISIBLE>true</VISIBLE>
+	</PICTURE>
+	
+	<PICTURE item="CharSel_Tier0" parent="CharSelection">
+		<BOUNDS>
+			<X>575</X>
+			<Y>327</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLE>true</VISIBLE>
+	</PICTURE>
+	
+	<PICTURE item="CharSel_Tier1" parent="CharSelection">
+		<BOUNDS>
+			<X>575</X>
+			<Y>377</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLE>true</VISIBLE>
+	</PICTURE>
+	
+	<PICTURE item="CharSel_Tier2" parent="CharSelection">
+		<BOUNDS>
+			<X>575</X>
+			<Y>427</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLE>true</VISIBLE>
+	</PICTURE>
+	
+	<PICTURE item="CharSel_Tier3" parent="CharSelection">
+		<BOUNDS>
+			<X>575</X>
+			<Y>477</Y>
+			<W>24</W>
+			<H>24</H>
+		</BOUNDS>
+		<STRETCH/>
+		<VISIBLE>true</VISIBLE>
+	</PICTURE>	
+
+	<LABEL item="CharSel_Name0" parent="CharSelection">
+		<FONT>FONTb11b</FONT>
+		<TEXTCOLOR>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>607</X>
+			<Y>320</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_01</TEXT>
+	</LABEL>
+
+	<LABEL item="CharSel_Name1" parent="CharSelection">
+		<FONT>FONTb11b</FONT>
+		<TEXTCOLOR>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>607</X>
+			<Y>370</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_01</TEXT>
+	</LABEL>
+
+	<LABEL item="CharSel_Name2" parent="CharSelection">
+		<FONT>FONTb11b</FONT>
+		<TEXTCOLOR>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>607</X>
+			<Y>420</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_01</TEXT>
+	</LABEL>
+
+	<LABEL item="CharSel_Name3" parent="CharSelection">
+		<FONT>FONTb11b</FONT>
+		<TEXTCOLOR>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>607</X>
+			<Y>470</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_01</TEXT>
+	</LABEL>
+
+	<LABEL item="CharSel_Level0" parent="CharSelection">
+		<FONT>FONTa10b</FONT>
+		<TEXTCOLOR>
+			<R>180</R>
+			<G>180</G>
+			<B>180</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>744</X>
+			<Y>327</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_02</TEXT>
+	</LABEL>
+
+	<LABEL item="CharSel_Level1" parent="CharSelection">
+		<FONT>FONTa10b</FONT>
+		<TEXTCOLOR>
+			<R>180</R>
+			<G>180</G>
+			<B>180</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>744</X>
+			<Y>377</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_02</TEXT>
+	</LABEL>
+
+	<LABEL item="CharSel_Level2" parent="CharSelection">
+		<FONT>FONTa10b</FONT>
+		<TEXTCOLOR>
+			<R>180</R>
+			<G>180</G>
+			<B>180</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>744</X>
+			<Y>427</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_02</TEXT>
+	</LABEL>
+
+	<LABEL item="CharSel_Level3" parent="CharSelection">
+		<FONT>FONTa10b</FONT>
+		<TEXTCOLOR>
+			<R>180</R>
+			<G>180</G>
+			<B>180</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>744</X>
+			<Y>477</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_02</TEXT>
+	</LABEL>
+
+	
+	
+<!-- 클랜 -->
+	<!-- Label : 클랜0 -->
+	<LABEL item="CharSel_ClanName0" parent="CharSelection">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>607</X>
+			<Y>333</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_03</TEXT>
+	</LABEL>
+
+	<LABEL item="CharSel_ClanName1" parent="CharSelection">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>607</X>
+			<Y>383</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_03</TEXT>
+	</LABEL>
+	
+	<LABEL item="CharSel_ClanName2" parent="CharSelection">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>607</X>
+			<Y>433</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_03</TEXT>
+	</LABEL>
+
+	<LABEL item="CharSel_ClanName3" parent="CharSelection">
+		<FONT>FONTa9</FONT>
+		<TEXTCOLOR>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TEXTCOLOR>
+		<BOUNDS>
+			<X>607</X>
+			<Y>483</Y>
+			<W>150</W>
+			<H>24</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_03</TEXT>
+	</LABEL>
+	
+	<BMBUTTON item="CharSel_SelectBtn0" parent="CharSelection">
+		<BOUNDS>
+			<X>560</X>
+			<Y>320</Y>
+			<W>238</W>
+			<H>39</H>
+		</BOUNDS>
+	</BMBUTTON>
+
+	<BMBUTTON item="CharSel_SelectBtn1" parent="CharSelection">
+		<BOUNDS>
+			<X>560</X>
+			<Y>370</Y>
+			<W>238</W>
+			<H>39</H>
+		</BOUNDS>
+	</BMBUTTON>
+
+	<BMBUTTON item="CharSel_SelectBtn2" parent="CharSelection">
+		<BOUNDS>
+			<X>560</X>
+			<Y>420</Y>
+			<W>238</W>
+			<H>39</H>
+		</BOUNDS>
+	</BMBUTTON>
+	
+	<BMBUTTON item="CharSel_SelectBtn3" parent="CharSelection">
+		<BOUNDS>
+			<X>560</X>
+			<Y>470</Y>
+			<W>238</W>
+			<H>39</H>
+		</BOUNDS>
+	</BMBUTTON>
+
+	<BMBUTTON item="CS_CreateChar" parent="CharSelection">
+		<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>41</X>
+			<Y>562</Y>
+			<W>91</W>
+			<H>27</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">char_create_off_kr.tga</BITMAP>
+		<BITMAP type="over">char_create_on_kr.tga</BITMAP>
+		<BITMAP type="down">char_create_on_kr.tga</BITMAP>
+	</BMBUTTON>
+
+	<BMBUTTON item="CS_DeleteChar" parent="CharSelection">
+		<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>186</X>
+			<Y>562</Y>
+			<W>91</W>
+			<H>27</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">char_delete_off_kr.tga</BITMAP>
+		<BITMAP type="over">char_delete_on_kr.tga</BITMAP>
+		<BITMAP type="down">char_delete_on_kr.tga</BITMAP>
+	</BMBUTTON>
+
+	<BMBUTTON item="CS_SelectChar" parent="CharSelection">
+		<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>525</X>
+			<Y>562</Y>
+			<W>91</W>
+			<H>27</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">char_select_off_kr.tga</BITMAP>
+		<BITMAP type="over">char_select_on_kr.tga</BITMAP>
+		<BITMAP type="down">char_select_on_kr.tga</BITMAP>
+	</BMBUTTON>
+
+	<BUTTON item="CS_SelectCharDefKey" parent="CharSelection">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>0</W>
+			<H>0</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_04</TEXT>
+		<DEFAULTKEY>ENTER</DEFAULTKEY>
+	</BUTTON>
+
+	<BMBUTTON item="CS_Prev" parent="CharSelection">
+		<BUTTONLOOK>NormalBmButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>670</X>
+			<Y>562</Y>
+			<W>91</W>
+			<H>27</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP type="up">logout_off_kr.tga</BITMAP>
+		<BITMAP type="over">logout_on_kr.tga</BITMAP>
+		<BITMAP type="down">logout_on_kr.tga</BITMAP>
+		<CONFIRMMESSAGE>STR:UI_CS_05</CONFIRMMESSAGE> <!-- GUNZ를 종료하시겠습니까? -->
+		<CONFIRMLOOK>DefaultFrameLook</CONFIRMLOOK>
+	</BMBUTTON>
+
+	<PICTURE item="CharSel_GameRoomUser" parent="CharSelection">
+		<BOUNDS>
+			<X>660</X>
+			<Y>30</Y>
+			<W>116</W>
+			<H>84</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>icon_gameroom.tga</BITMAP>
+		<VISIBLE>false</VISIBLE>
+	</PICTURE>
+
+	<PICTURE item="CharSel_TopScreen" parent="CharSelection">
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>802</W>
+			<H>602</H>
+		</BOUNDS>
+		<STRETCH/>
+		<BITMAP>blacknullframe.tga</BITMAP>
+	</PICTURE>
+
+	<FRAME item="CS_ConfirmDeleteChar">
+		<FRAMELOOK>DefaultFrameLook</FRAMELOOK>
+		<BOUNDS>
+			<X>0</X>
+			<Y>0</Y>
+			<W>340</W>
+			<H>181</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>center</HALIGN>
+			<VALIGN>center</VALIGN>
+		</ALIGN>
+		<RESIZABLE>false</RESIZABLE>
+		<MOVABLE>false</MOVABLE>
+		<TEXT>STR:UI_CS_06</TEXT>
+		<VISIBLE>FALSE</VISIBLE>
+	</FRAME>
+	
+	<LABEL item="CS_Label" parent="CS_ConfirmDeleteChar">
+		<BOUNDS>
+			<X>19</X>
+			<Y>46</Y>
+			<W>300</W>
+			<H>20</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_07</TEXT>
+	</LABEL>
+
+	<LABEL item="CS_Label" parent="CS_ConfirmDeleteChar">
+		<BOUNDS>
+			<X>19</X>
+			<Y>66</Y>
+			<W>300</W>
+			<H>20</H>
+		</BOUNDS>
+		<TEXT>STR:UI_CS_08</TEXT>
+	</LABEL>
+
+	<EDIT item="CS_DeleteCharNameEdit" parent="CS_ConfirmDeleteChar">
+		<EDITLOOK>NullEditLook</EDITLOOK>
+		<BOUNDS>
+			<X>19</X>
+			<Y>92</Y>
+			<W>140</W>
+			<H>24</H>
+		</BOUNDS>
+		<ALIGN>
+			<HALIGN>center</HALIGN>
+		</ALIGN>
+	</EDIT>
+
+	<BUTTON item="CS_DeleteCharButton" parent="CS_ConfirmDeleteChar">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>116</X>
+			<Y>130</Y>
+			<W>100</W>
+			<H>32</H>
+		</BOUNDS>
+		<TEXT>STR:UI_COMMON_OK</TEXT>
+		<DEFAULTKEY>ENTER</DEFAULTKEY>
+	</BUTTON>
+
+	<BUTTON item="CS_CloseConfirmDeleteCharButton" parent="CS_ConfirmDeleteChar">
+		<BUTTONLOOK>DefaultButtonLook</BUTTONLOOK>
+		<BOUNDS>
+			<X>221</X>
+			<Y>130</Y>
+			<W>100</W>
+			<H>32</H>
+		</BOUNDS>
+		<TEXT>STR:UI_COMMON_CANCEL</TEXT>
+		<DEFAULTKEY>ESC</DEFAULTKEY>
+	</BUTTON>
+</XML>
